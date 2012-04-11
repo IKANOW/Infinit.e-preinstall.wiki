@@ -1,3 +1,3 @@
 Welcome to the Infinit.e-preinstall wiki!
-
+Instructions for using yum to download the binaries generated from the sources maintained here can be found on the [Infinit.e OSS wiki](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+downloading+and+installing+the+platform).
 Details of releases and other links are under the [Infinit.e repository wiki](https://github.com/IKANOW/Infinit.e/wiki).
